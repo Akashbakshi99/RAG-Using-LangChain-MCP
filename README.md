@@ -33,7 +33,7 @@ All three answer questions through the same pipeline.
 ### 1. CLI (`ask.py`)
 
 ```bash
-python ask.py "What is Retrieval-Augmented Generation?"   # one-shot
+python ask.py "What is the standard meal expense cap during business travel at Texazdi X?"   # one-shot
 python ask.py                                             # interactive prompt
 ```
 
@@ -49,7 +49,7 @@ Then query it (send the `API_KEY` from your `.env` as the `x-api-key` header):
 curl -X POST http://127.0.0.1:8000/query \
   -H "Content-Type: application/json" \
   -H "x-api-key: your_choice" \
-  -d '{"question": "What is Retrieval-Augmented Generation?"}'
+  -d '{"question": " How many days of paid annual leave can be carried over to the next year, and what is the total annual leave allotment?"}'
 ```
 
 Health check: `GET http://127.0.0.1:8000/health`
