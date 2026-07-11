@@ -1,3 +1,0 @@
-# NLTK tokenizer data is committed as-is; never apply line-ending conversion
-# (the .pickle files are binary and CRLF conversion would corrupt them).
-nltk_data/** -text
