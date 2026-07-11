@@ -1,0 +1,86 @@
+[
+  {
+    "id": "q1",
+    "question": "What is Retrieval-Augmented Generation?",
+    "expected_answer": "A technique that combines a language model with an external knowledge store to produce more accurate and grounded responses.",
+    "expected_chunk_ids": ["chunk-0"],
+    "type": "answerable"
+  },
+  {
+    "id": "q2",
+    "question": "How does a RAG system find relevant passages?",
+    "expected_answer": "It retrieves relevant passages from a document index, often using vector similarity search over embeddings.",
+    "expected_chunk_ids": ["chunk-0"],
+    "type": "answerable"
+  },
+  {
+    "id": "q3",
+    "question": "Why is RAG useful for private or frequently updated documents?",
+    "expected_answer": "Because the underlying model does not need to be retrained whenever the knowledge base changes.",
+    "expected_chunk_ids": ["chunk-1"],
+    "type": "answerable"
+  },
+  {
+    "id": "q4",
+    "question": "How many days per week can employees work remotely?",
+    "expected_answer": "Up to three days per week, subject to manager approval.",
+    "expected_chunk_ids": ["chunk-2"],
+    "type": "answerable"
+  },
+  {
+    "id": "q5",
+    "question": "Within how many days must employees submit expense reports?",
+    "expected_answer": "Within thirty days of purchase.",
+    "expected_chunk_ids": ["chunk-2"],
+    "type": "answerable"
+  },
+  {
+    "id": "q6",
+    "question": "Who should harassment or code-of-conduct violations be reported to?",
+    "expected_answer": "Human Resources.",
+    "expected_chunk_ids": ["chunk-3"],
+    "type": "answerable"
+  },
+  {
+    "id": "q7",
+    "question": "What must all production systems enforce for data security?",
+    "expected_answer": "Multi-factor authentication, and encryption of data both at rest and in transit.",
+    "expected_chunk_ids": ["chunk-4"],
+    "type": "answerable"
+  },
+  {
+    "id": "q8",
+    "question": "How quickly must employees report suspected phishing or security incidents?",
+    "expected_answer": "Within one hour of discovery.",
+    "expected_chunk_ids": ["chunk-4"],
+    "type": "answerable"
+  },
+  {
+    "id": "q9",
+    "question": "What is the minimum password length required?",
+    "expected_answer": "A minimum of twelve characters, with no reuse of the last ten passwords.",
+    "expected_chunk_ids": ["chunk-5"],
+    "type": "answerable"
+  },
+  {
+    "id": "q10",
+    "question": "What is the capital of France?",
+    "expected_answer": null,
+    "expected_chunk_ids": [],
+    "type": "off-topic"
+  },
+  {
+    "id": "q11",
+    "question": "Who won the 2022 FIFA World Cup?",
+    "expected_answer": null,
+    "expected_chunk_ids": [],
+    "type": "off-topic"
+  },
+  {
+    "id": "q12",
+    "question": "Give me a recipe for chocolate cake.",
+    "expected_answer": null,
+    "expected_chunk_ids": [],
+    "type": "off-topic"
+  }
+]

@@ -1,0 +1,15 @@
+fastapi>=0.115
+uvicorn[standard]
+httpx
+pydantic
+pydantic-settings
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-google-genai
+pypdf
+pinecone-text
+pinecone
+fastmcp
+pytest
